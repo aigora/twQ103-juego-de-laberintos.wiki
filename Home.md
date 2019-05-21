@@ -67,7 +67,7 @@ https://github.com/aigora/twQ103-juego-de-laberintos/blob/master/Images/intjuego
 
 Dentro de la la función `int juego (int numero, int xmax, int ymax, int movimientos,char laberinto[6][40][60])` necesitaremos explicar como se mueve nuestro asterisco a lo largo del laberinto, es decir, que sucede cuando pulsamos por ejemplo la tecla 'a' (movimiento a la izquierda)
 
-
+https://github.com/aigora/twQ103-juego-de-laberintos/blob/master/Images/MovientoA.PNG
 
 La función `void estadistica()` nos va a ayudar a guardar las estadísticas registradas en el programa. En esta función incluiremos el fichero estadisticas.txt en modo lectura para que le programa pueda acceder a ellas. 
 El juego nos mostrará por pantalla el porcentaje de veces que se ha elegido un determinado  nivel y los movimientos medios que hemos necesitado.
