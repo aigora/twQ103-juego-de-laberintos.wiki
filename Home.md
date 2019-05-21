@@ -82,6 +82,10 @@ El fichero laberintos.txt es donde tenemos almacenados los laberintos, cada uno 
 El fichero glaberintos.txt es el fichero que usamos para guardar nuestra partida en curso y posteriormente poder cargarla y continuar con ella cuando nos plazca . Para ello abriremos el fichero glaberintos.txt de modo lectura donde está almacenado el laberinto en el que estamos jugando y el número de movimientos que llevábamos hasta que decidimos guardarlo. Esto nos facilita retomar nuestras anteriores partidas. Posteriormente abriremos este mismo fichero en modo escritura para sobreescribir la partida que habíamos guardado y poder continuar con ella sin perder nuestra posición ni nuestros movimientos.
 
 
+DIAGRAMA DE FLUJO
+
+https://github.com/aigora/twQ103-juego-de-laberintos/blob/master/Images/DiagramaDeFlujo.jpeg
+
 
   
 
