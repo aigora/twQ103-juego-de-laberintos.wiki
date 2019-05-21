@@ -60,7 +60,11 @@ En el void main (función principal) declara todas las funciones que utilizaremo
 
 El laberinto en el fichero esta formado por almohadillas(#) simulando las paredes y por ‘Z’ simulando espacios. Una vez cargado en memoria las ‘Z’ se sustituyen por espacios.
 
-la función `int juego (int numero, int xmax, int ymax, int movimientos,char laberinto[6][40][60])`  tiene distintos fragmentos
+la función `int juego (int numero, int xmax, int ymax, int movimientos,char laberinto[6][40][60])`  tiene distintos fragmentos.
+
+https://github.com/aigora/twQ103-juego-de-laberintos/blob/master/Images/intjuego.PNG
+
+
 
 
 
