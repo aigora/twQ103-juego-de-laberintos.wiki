@@ -52,6 +52,7 @@ W – Moverse hacia arriba
 S – Moverse hacia abajo
 A – Moverse hacia la izquierda
 D – Moverse hacia la derecha
+Cuando pulsas una letra, pulsa INTRO a continuación para que el asterisco se mueva.
 
 
 EXPLICACIÓN SOBRE FUNCIONES IMPLEMENTADAS
@@ -63,6 +64,15 @@ El laberinto en el fichero esta formado por almohadillas(#) simulando las parede
 la función `int juego (int numero, int xmax, int ymax, int movimientos,char laberinto[6][40][60])`  tiene distintos fragmentos.
 
 https://github.com/aigora/twQ103-juego-de-laberintos/blob/master/Images/intjuego.PNG
+
+Los ficheros que hemos usado en el trabajo son de tipo .txt. 
+El fichero laberintos.txt es donde tenemos almacenados los laberintos, cada uno con dimensiones distintas. Abriremos este archivo tipo lectura para , según que laberintos seleccionemos, lo recorra leyéndolo.
+
+El fichero glaberintos.txt es el fichero que usamos para guardar nuestra partida en curso y posteriormente poder cargarla y continuar con ella cuando nos plazca . Para ello abriremos el fichero glaberintos.txt de modo lectura donde está almacenado el laberinto en el que estamos jugando y el número de movimientos que llevábamos hasta que decidimos guardarlo. Esto nos facilita retomar nuestras anteriores partidas. Posteriormente abriremos este mismo fichero en modo escritura para sobreescribir la partida que habíamos guardado y poder continuar con ella sin perder nuestra posición ni nuestros movimientos.
+
+
+
+  
 
 
 
