@@ -59,11 +59,18 @@ EXPLICACIÓN SOBRE FUNCIONES IMPLEMENTADAS
 
 En el void main (función principal) declara todas las funciones que utilizaremos y abre el fichero laberintos.txt. de formato lectura . Una vez abierto procede a leer los cinco laberintos que los  guarda en una matriz llamada laberinto. En la matriz laberinto , la primera coordenada se refiere al número de laberinto , y la 2 y 3 hacen referencia a la dimensión de cada laberinto.
 
-El laberinto en el fichero esta formado por almohadillas(#) simulando las paredes y por ‘Z’ simulando espacios. Una vez cargado en memoria las ‘Z’ se sustituyen por espacios.
+El laberinto en el fichero laberintos.txt esta formado por almohadillas(#) simulando las paredes y por ‘Z’ simulando espacios. Una vez cargado en memoria las ‘Z’ se sustituyen por espacios.
 
 la función `int juego (int numero, int xmax, int ymax, int movimientos,char laberinto[6][40][60])`  tiene distintos fragmentos.
 
 https://github.com/aigora/twQ103-juego-de-laberintos/blob/master/Images/intjuego.PNG
+
+La función `void estadistica()` nos va a ayudar a guardar las estadísticas registradas en el programa. En esta función incluiremos el fichero estadisticas.txt en modo lectura para que le programa pueda acceder a ellas. 
+El juego nos mostrará por pantalla el porcentaje de veces que se ha elegido un determinado  nivel y los movimientos medios que hemos necesitado.
+
+La función `void intestadisticas(int nivel, int movimientos)` la utilizamos para incluir el fichero Estadisticas.txt el cual proporcionará información acerca del nivel de laberinto escogido y el número de movimientos que hemos necesitado para completarlo. 
+A su vez, utilizamos un fichero auxiliar llamado BEstadisticas.txt que almacenará la información de Estadisticas.txt y también las nuevas estadísticas recibidas.
+Posteriormente le pasará todas las estadísticas actualizadas al completo a Estadisticas.txt.
 
 Los ficheros que hemos usado en el trabajo son de tipo .txt. 
 El fichero laberintos.txt es donde tenemos almacenados los laberintos, cada uno con dimensiones distintas. Abriremos este archivo tipo lectura para , según que laberintos seleccionemos, lo recorra leyéndolo.
